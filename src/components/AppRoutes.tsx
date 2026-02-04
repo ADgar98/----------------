@@ -7,10 +7,10 @@ import { AddFormPage } from "../pages/AddFormPage";
 function AppRoutes() {
   return (
     <Routes>
-      <Route path="/" element={<MainPage />}>
-        <Route path="/products/:id" element={<ProductCard />} />
+      <Route path="/test-work" element={<MainPage />}>
+        <Route path="/test-work/products/:id" element={<ProductCard />} />
       </Route>
-      <Route path="/create-product" element={<AddFormPage />}></Route>
+      <Route path="/test-work/create-product" element={<AddFormPage />}></Route>
     </Routes>
   );
 }

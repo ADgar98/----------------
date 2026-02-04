@@ -42,7 +42,7 @@ export const Header = () => {
           )}
 
           <button
-            onClick={() => navigate("/create-product")}
+            onClick={() => navigate("/test-work/create-product")}
             className={styles.headerBtn}
           >
             Добавить

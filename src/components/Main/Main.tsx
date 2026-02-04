@@ -35,7 +35,7 @@ export const Main = () => {
                 cardPosts?.map((post) => {
                   return (
                     <Card
-                      onClick={() => navigate(`/products/${post.id}`)}
+                      onClick={() => navigate(`/test-work/products/${post.id}`)}
                       key={post.id}
                       card_img={post.imageUrl}
                       cardDescription={post.description}
@@ -54,7 +54,7 @@ export const Main = () => {
                     return (
                       <>
                         <Card
-                          onClick={() => navigate(`/products/${post.id}`)}
+                          onClick={() => navigate(`/test-work/products/${post.id}`)}
                           key={post.id}
                           card_img={post.imageUrl}
                           cardDescription={post.description}
