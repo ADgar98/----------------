@@ -26,10 +26,20 @@ export const AddForm = () => {
 
   const onSubmit = (data: { title: string }) => {
     if (!data.title.trim()) {
+      console.log(data.title.length);
       setErr(true);
       setInputErr("Введите описание");
       return;
+    } else if (data.title.length < 3) {
+      console.log(data.title.length);
+      
+      setErr(true);
+      setInputErr("Слишком короткое описание");
+      return;
     }
+
+
+    
 
     const generateId = () => {
       return Date.now().toString() + Math.random().toString(36).substr(2, 9);
@@ -67,7 +77,7 @@ export const AddForm = () => {
       setErr(false);
     }, 5000);
   }, [err]);
-  
+
   return (
     <div className={styles.formContainer}>
       <form className={styles.formBox} onSubmit={handleSubmit(onSubmit)}>
