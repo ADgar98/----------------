@@ -1,0 +1,21 @@
+.headerNav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+.headerBtn{
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+}
+.headerBtn:hover{
+    background-color: rgba(71, 74, 81, 0.3);
+    color: white;
+}
+
+.headerButtons{
+    display: flex;
+    flex-direction: row;
+    column-gap: 10px;
+}
