@@ -102,7 +102,7 @@ export const AddForm = () => {
         <button
           className={styles.formBtn}
           type="button"
-          onClick={() => navigate("/")}
+          onClick={() => navigate("/test-work")}
         >
           На главную
         </button>
